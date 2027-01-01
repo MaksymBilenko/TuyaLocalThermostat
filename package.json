@@ -1,7 +1,7 @@
 {
   "name": "homebridge-tuya-local-thermostat",
   "displayName": "Tuya Local Thermostat",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Local LAN control for Tuya floor heating thermostats without Tuya Cloud",
   "author": "Maksym Bilenko",
   "license": "MIT",

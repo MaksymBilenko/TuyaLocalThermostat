@@ -2,6 +2,14 @@
 
 A Homebridge plugin for **local LAN control** of Tuya floor-heating thermostats (category `wk`, protocol `3.5`). It speaks directly to the thermostat over TCP port `6668` — no Tuya Cloud, no developer account, and no subscription.
 
+## Relationship to other Tuya plugins
+
+This plugin is an **independent implementation**, not a fork or copy of another Homebridge plugin.
+
+It is intended as a **local, cloud-free replacement for cloud-dependent Tuya thermostat plugins**, such as `@homebridge-plugins/homebridge-tuya` (Tuya Cloud). It provides the same core thermostat control in Apple Home — power on/off, target temperature, current temperature, manual mode, and the device schedule mode — but without Tuya Open API credentials, Tuya Cloud, a developer account, or a cloud subscription.
+
+Control is performed directly over the local network using Tuya protocol `3.5` on TCP port `6668`.
+
 ## Features
 
 - Turn heating on/off (`DP 1`).
