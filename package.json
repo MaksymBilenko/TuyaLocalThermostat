@@ -1,0 +1,42 @@
+{
+  "name": "homebridge-tuya-local-thermostat",
+  "displayName": "Tuya Local Thermostat",
+  "version": "1.0.0",
+  "description": "Local LAN control for Tuya floor heating thermostats without Tuya Cloud",
+  "author": "Maksym Bilenko",
+  "license": "MIT",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "lib",
+    "config.schema.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "homebridge-plugin",
+    "homebridge",
+    "tuya",
+    "thermostat",
+    "floor heating",
+    "underfloor heating",
+    "local",
+    "lan",
+    "supports-hap"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaksymBilenko/TuyaLocalThermostat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MaksymBilenko/TuyaLocalThermostat/issues"
+  },
+  "homepage": "https://github.com/MaksymBilenko/TuyaLocalThermostat#readme",
+  "engines": {
+    "homebridge": "^1.8.0 || ^2.0.0",
+    "node": "^20.19.0 || ^22.12.0 || >=24.0.0"
+  },
+  "dependencies": {
+    "tuyapi": "^7.7.2"
+  }
+}

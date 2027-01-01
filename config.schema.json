@@ -1,0 +1,97 @@
+{
+  "pluginAlias": "TuyaLocalThermostat",
+  "pluginType": "platform",
+  "singular": false,
+  "headerDisplay": "Control Tuya floor-heating thermostats directly over the local network without Tuya Cloud.",
+  "footerDisplay": "Local keys are device secrets. Do not commit them to public repositories.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "title": "Platform Name",
+        "type": "string",
+        "default": "Tuya Local Thermostat",
+        "description": "Name shown in the Homebridge log for this platform."
+      },
+      "devices": {
+        "title": "Thermostats",
+        "type": "array",
+        "default": [],
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "title": "Display Name",
+              "type": "string",
+              "description": "HomeKit accessory name. If omitted, a name based on the device ID is used."
+            },
+            "id": {
+              "title": "Tuya Device ID",
+              "type": "string",
+              "minLength": 1,
+              "description": "Device ID (virtual ID) from the Tuya app or Tuya device list."
+            },
+            "localKey": {
+              "title": "Local Key",
+              "type": "string",
+              "minLength": 16,
+              "maxLength": 16,
+              "description": "16-character device local key. Keep it secret."
+            },
+            "ip": {
+              "title": "IP Address",
+              "type": "string",
+              "minLength": 1,
+              "placeholder": "192.168.1.50",
+              "description": "Local IP address of the thermostat. Reserve it in DHCP."
+            },
+            "version": {
+              "title": "Protocol Version",
+              "type": "string",
+              "default": "3.5",
+              "oneOf": [
+                { "title": "3.5 (tested)", "enum": ["3.5"] },
+                { "title": "3.4", "enum": ["3.4"] },
+                { "title": "3.3", "enum": ["3.3"] }
+              ],
+              "description": "Local Tuya protocol version."
+            },
+            "pollInterval": {
+              "title": "Poll Interval (seconds)",
+              "type": "integer",
+              "default": 15,
+              "minimum": 5,
+              "description": "How often the thermostat state is refreshed."
+            },
+            "minTemp": {
+              "title": "Minimum Target Temperature (°C)",
+              "type": "number",
+              "default": 5,
+              "description": "Minimum allowed target temperature in HomeKit."
+            },
+            "maxTemp": {
+              "title": "Maximum Target Temperature (°C)",
+              "type": "number",
+              "default": 35,
+              "description": "Maximum allowed target temperature in HomeKit."
+            },
+            "scheduleMode": {
+              "title": "Show Auto (Device Schedule) Mode",
+              "type": "boolean",
+              "default": true,
+              "description": "Expose HomeKit Auto mode backed by the thermostat's built-in schedule."
+            }
+          },
+          "required": [
+            "id",
+            "localKey",
+            "ip"
+          ]
+        }
+      }
+    },
+    "required": [
+      "name"
+    ]
+  }
+}
