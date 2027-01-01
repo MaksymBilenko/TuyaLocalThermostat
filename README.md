@@ -1,5 +1,7 @@
 # Tuya Local Thermostat
 
+[![certified-by-homebridge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/homebridge/plugins/latest/assets/badges/homebridge-tuya-local-thermostat.json&style=flat)](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge)
+
 A Homebridge plugin for **local LAN control** of Tuya floor-heating thermostats (category `wk`, protocol `3.5`). It speaks directly to the thermostat over TCP port `6668` — no Tuya Cloud, no developer account, and no subscription.
 
 ## Relationship to other Tuya plugins
